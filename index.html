@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <div class="navbar">
+      <span class="menu-toggle" onclick="toggleSidebar()"
+        ><i class="fa-solid fa-bars"></i
+      ></span>
+      <a href="./profile.html" class="profile"
+        ><i class="fa-solid fa-user"></i>Hesabım</a
+      >
+    </div>
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+      <button class="close-btn" onclick="toggleSidebar()">✕</button>
+      <div class="sidebar-links">
+        <a href="./index.html" class="logo">
+          <img src="./img/logo.png" alt="Logo" height="40px" />
+        </a>
+        <a href="./index.html">Ana Sayfa</a>
+        <a href="./products.html">Ürünler</a>
+        <a href="./sales.html">Satışlar</a>
+      </div>
+    </div>
+
+    <!-- Ana Sayfa -->
+    <div class="content">
+      <!-- Kartlar -->
+      <div class="card-grid">
+        <div class="card">
+          <div class="card-content">
+            <span class="card-title">Toplam Kazanç</span>
+            <span class="card-price">512.000 ₺</span>
+          </div>
+          <i class="card-icon fa-solid fa-money-bills"></i>
+        </div>
+
+        <div class="card">
+          <div class="card-content">
+            <span class="card-title">Günlük Kazanç</span>
+            <span class="card-price">47.000 ₺</span>
+          </div>
+          <i class="card-icon fa-solid fa-money-bill"></i>
+        </div>
+
+        <div class="card">
+          <div class="card-content">
+            <span class="card-title">Günlük Satış</span>
+            <span class="card-price">124 Adet</span>
+          </div>
+          <i class="card-icon fas fa-chart-line"></i>
+        </div>
+
+        <div class="card">
+          <div class="card-content">
+            <span class="card-title">Toplam Satış</span>
+            <span class="card-price">272 Adet</span>
+          </div>
+          <i class="card-icon fas fa-shopping-cart"></i>
+        </div>
+      </div>
+
+      <!-- Urun Detay -->
+      <div class="product-grid">
+        <div class="prod-card">
+          <div class="prod-card-content">
+            <span class="prod-card-title">En Çok Satan Ürün</span>
+            <span><i class="fas fa-trophy prod-icon"></i></span>
+          </div>
+          <div class="prod-img">
+            <img src="./img/nike.png" height="200px" />
+            <span class="prod-card-title">Nike Air Force</span>
+          </div>
+          <div class="prod-info">
+            <span>350 Adet Satıldı</span>
+          </div>
+        </div>
+        <div class="prod-card">
+          <div class="prod-card-content">
+            <span class="prod-card-title">Tükenmek Üzere</span>
+            <span><i class="fa-solid fa-arrow-trend-down prod-icon"></i></span>
+          </div>
+          <div class="prod-img">
+            <img src="./img/airpods.png" height="200px" />
+            <span class="prod-card-title">Airpods Max</span>
+          </div>
+          <div class="prod-info">
+            <span>3 Adet Kaldı</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Grafikler -->
+      <div id="chart" class="chart-card"></div>
+      <div id="donut-chart" class="chart-card"></div>
+    </div>
+  </body>
+  <script src="https://cdn.jsdelivr.net/npm/apexcharts"></script>
+  <script src="script.js"></script>
+</html>

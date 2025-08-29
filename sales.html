@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Satışlar</title>
+    <link
+      href="
+https://cdn.jsdelivr.net/npm/sweetalert2@11.22.5/dist/sweetalert2.min.css
+"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.datatables.net/1.13.6/css/jquery.dataTables.min.css"
+    />
+
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="navbar">
+      <span class="menu-toggle" onclick="toggleSidebar()"
+        ><i class="fa-solid fa-bars"></i
+      ></span>
+      <a href="./profile.html" class="profile"
+        ><i class="fa-solid fa-user"></i>Hesabım</a
+      >
+    </div>
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+      <button class="close-btn" onclick="toggleSidebar()">✕</button>
+      <div class="sidebar-links">
+        <a href="./index.html" class="logo">
+          <img src="./img/logo.png" alt="Logo" height="40px" />
+        </a>
+        <a href="./index.html">Ana Sayfa</a>
+        <a href="./products.html">Ürünler</a>
+        <a href="./sales.html">Satışlar</a>
+      </div>
+    </div>
+
+    <div class="content">
+      <div class="table-container">
+        <table class="salesTable display">
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>Ürün Adı</th>
+              <th>Adet</th>
+              <th>Toplam Fiyat</th>
+              <th>Tarih</th>
+              <th>İşlemler</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+  </body>
+  <script src="
+https://cdn.jsdelivr.net/npm/sweetalert2@11.22.5/dist/sweetalert2.all.min.js
+"></script>
+  <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+  <script src="https://cdn.datatables.net/1.13.6/js/jquery.dataTables.min.js"></script>
+  <script src="script-prod.js"></script>
+</html>
